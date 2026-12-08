@@ -1,0 +1,9 @@
+.env
+.env.*
+*.macro
+*.mdr
+*.log
+*.jsonl
+private/
+exports/
+__pycache__/
